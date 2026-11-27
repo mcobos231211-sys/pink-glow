@@ -1,0 +1,128 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fff7fa;
+    color: #704456;
+    text-align: center;
+}
+
+header {
+    background: linear-gradient(135deg, #f7c5d8, #fce5ed);
+    padding: 35px 15px;
+}
+
+header h1 {
+    color: #a94f76;
+    font-size: 38px;
+    letter-spacing: 3px;
+}
+
+header p {
+    color: #8d5870;
+    font-size: 17px;
+}
+
+nav {
+    background-color: #d98eac;
+    padding: 16px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffe8f1;
+}
+
+section {
+    padding: 35px 20px;
+}
+
+h2 {
+    color: #bd668b;
+}
+
+.boton, button {
+    display: inline-block;
+    background-color: #d98eac;
+    color: white;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 25px;
+    text-decoration: none;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.boton:hover, button:hover {
+    background-color: #bd668b;
+}
+
+.ofertas {
+    background-color: #fce3ed;
+    padding: 35px 20px;
+}
+
+.ofertas h3 {
+    color: #a94f76;
+}
+
+.productos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.producto {
+    background-color: white;
+    width: 260px;
+    padding: 18px;
+    border-radius: 18px;
+    box-shadow: 0 4px 15px #eac6d5;
+}
+
+.producto img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 13px;
+}
+
+.producto h3 {
+    color: #bd668b;
+}
+
+.precio {
+    color: #a94f76;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.frase {
+    background-color: #fce3ed;
+    font-style: italic;
+}
+
+footer {
+    background-color: #d98eac;
+    color: white;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    header h1 {
+        font-size: 29px;
+    }
+}
